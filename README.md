@@ -15,6 +15,8 @@ Previously I was a PhD student at Imperial College London, supervised by [Prof. 
 
 ## Links
 
+[CV (PDF)](assets/James_Odgers_CV.pdf)
+
 [github](https://github.com/jamesacodgers)
 
 [linkedin](https://www.linkedin.com/in/james-odgers-48692315a/)
